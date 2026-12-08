@@ -1,13 +1,13 @@
 {
   "scanner_name": "Aurora Nifty 200 — Daily 22/55 Trend Reversal",
-  "generated_at": "2026-12-07T00:58:13.530480+05:30",
+  "generated_at": "2026-12-08T06:10:34.818733+05:30",
   "market_status": "CLOSED — LAST TRADING DATA",
   "market_data_date": "2026-12-04",
   "market_data_session_display": "04-Dec-2026 03:30 PM IST",
-  "data_fetched_at": "2026-12-07T00:58:00.687050+05:30",
-  "data_fetched_display": "07-Dec-2026 12:58 AM IST",
-  "page_refreshed_at": "2026-12-07T00:58:13.530480+05:30",
-  "page_refreshed_display": "07-Dec-2026 12:58 AM IST",
+  "data_fetched_at": "2026-12-08T06:10:27.225097+05:30",
+  "data_fetched_display": "08-Dec-2026 06:10 AM IST",
+  "page_refreshed_at": "2026-12-08T06:10:34.818733+05:30",
+  "page_refreshed_display": "08-Dec-2026 06:10 AM IST",
   "universe": "Nifty 200",
   "timeframe": "Daily",
   "candidate_count": 5,
@@ -43,8 +43,8 @@
       "cmp": 20040.0,
       "ema22": 19400.0,
       "ema55": 19353.06,
-      "ema150": 18451.97,
-      "ema200": 17877.65,
+      "ema150": 18451.99,
+      "ema200": 17877.81,
       "macd": 222.76,
       "macd_signal": 5.71,
       "macd_histogram": 217.04,
@@ -52,7 +52,7 @@
       "rvol": 0.67,
       "candle": "None",
       "spread_22_55": 46.94,
-      "spread_150_200": 574.33
+      "spread_150_200": 574.18
     },
     {
       "stock": "POWERINDIA",
@@ -62,7 +62,7 @@
       "ema22": 30783.56,
       "ema55": 30552.82,
       "ema150": 30190.19,
-      "ema200": 29321.03,
+      "ema200": 29321.06,
       "macd": 814.29,
       "macd_signal": 533.18,
       "macd_histogram": 281.1,
@@ -70,7 +70,7 @@
       "rvol": 0.45,
       "candle": "None",
       "spread_22_55": 230.74,
-      "spread_150_200": 869.16
+      "spread_150_200": 869.13
     },
     {
       "stock": "ABB",
@@ -79,8 +79,8 @@
       "cmp": 7443.0,
       "ema22": 7068.51,
       "ema55": 7000.66,
-      "ema150": 6894.47,
-      "ema200": 6785.25,
+      "ema150": 6894.48,
+      "ema200": 6785.32,
       "macd": 158.33,
       "macd_signal": 97.12,
       "macd_histogram": 61.21,
@@ -88,7 +88,7 @@
       "rvol": 0.64,
       "candle": "Bullish Harami",
       "spread_22_55": 67.84,
-      "spread_150_200": 109.22
+      "spread_150_200": 109.16
     },
     {
       "stock": "GVT&D",
