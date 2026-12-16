@@ -1,21 +1,40 @@
 {
   "scanner_name": "Aurora Nifty 200 — Daily 22/55 Trend Reversal",
-  "generated_at": "2026-12-15T14:21:04.925699+05:30",
+  "generated_at": "2026-12-16T10:39:45.083187+05:30",
   "market_status": "CLOSED — TODAY'S DATA",
-  "market_data_date": "2026-12-15",
-  "market_data_session_display": "15-Dec-2026 03:30 PM IST",
-  "data_fetched_at": "2026-12-15T14:20:57.492991+05:30",
-  "data_fetched_display": "15-Dec-2026 02:20 PM IST",
-  "page_refreshed_at": "2026-12-15T14:21:04.925699+05:30",
-  "page_refreshed_display": "15-Dec-2026 02:21 PM IST",
+  "market_data_date": "2026-12-16",
+  "market_data_session_display": "16-Dec-2026 03:30 PM IST",
+  "data_fetched_at": "2026-12-16T10:39:35.928114+05:30",
+  "data_fetched_display": "16-Dec-2026 10:39 AM IST",
+  "page_refreshed_at": "2026-12-16T10:39:45.083187+05:30",
+  "page_refreshed_display": "16-Dec-2026 10:39 AM IST",
   "universe": "Nifty 200",
   "timeframe": "Daily",
-  "candidate_count": 0,
+  "candidate_count": 1,
   "mandatory_rules": [
     "22 EMA crossed above 55 EMA within 1–3 completed sessions.",
     "Current price above 22, 55, 150 and 200 EMA.",
     "150 EMA above 200 EMA."
   ],
   "secondary_note": "MACD, RVOL and reversal candles are displayed as secondary information only and do not filter candidates.",
-  "candidates": []
+  "candidates": [
+    {
+      "stock": "SIEMENS",
+      "cross_date": "15-Dec-2026",
+      "sessions_since_cross": 1,
+      "cmp": 3781.2,
+      "ema22": 3661.81,
+      "ema55": 3655.08,
+      "ema150": 3636.62,
+      "ema200": 3602.69,
+      "macd": 34.21,
+      "macd_signal": 28.34,
+      "macd_histogram": 5.87,
+      "macd_status": "Bullish Cross — 2 sessions ago",
+      "rvol": 2.14,
+      "candle": "None",
+      "spread_22_55": 6.73,
+      "spread_150_200": 33.92
+    }
+  ]
 }
