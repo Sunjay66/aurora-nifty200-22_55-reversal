@@ -1,13 +1,13 @@
 {
   "scanner_name": "Aurora Nifty 200 — Daily 22/55 Trend Reversal",
-  "generated_at": "2026-12-20T21:47:02.158250+05:30",
+  "generated_at": "2026-12-22T01:52:55.275279+05:30",
   "market_status": "CLOSED — LAST TRADING DATA",
   "market_data_date": "2026-12-18",
   "market_data_session_display": "18-Dec-2026 03:30 PM IST",
-  "data_fetched_at": "2026-12-20T21:46:49.314677+05:30",
-  "data_fetched_display": "20-Dec-2026 09:46 PM IST",
-  "page_refreshed_at": "2026-12-20T21:47:02.158250+05:30",
-  "page_refreshed_display": "20-Dec-2026 09:47 PM IST",
+  "data_fetched_at": "2026-12-22T01:52:45.179645+05:30",
+  "data_fetched_display": "22-Dec-2026 01:52 AM IST",
+  "page_refreshed_at": "2026-12-22T01:52:55.275279+05:30",
+  "page_refreshed_display": "22-Dec-2026 01:52 AM IST",
   "universe": "Nifty 200",
   "timeframe": "Daily",
   "candidate_count": 3,
@@ -26,7 +26,7 @@
       "ema22": 4229.09,
       "ema55": 4228.06,
       "ema150": 4192.73,
-      "ema200": 4094.44,
+      "ema200": 4094.43,
       "macd": -0.64,
       "macd_signal": 11.45,
       "macd_histogram": -12.08,
@@ -34,7 +34,7 @@
       "rvol": 0.63,
       "candle": "None",
       "spread_22_55": 1.03,
-      "spread_150_200": 98.29
+      "spread_150_200": 98.3
     },
     {
       "stock": "BHARATFORG",
@@ -44,7 +44,7 @@
       "ema22": 1862.21,
       "ema55": 1851.79,
       "ema150": 1866.5,
-      "ema200": 1837.67,
+      "ema200": 1837.65,
       "macd": 41.74,
       "macd_signal": 32.29,
       "macd_histogram": 9.45,
@@ -52,7 +52,7 @@
       "rvol": 0.61,
       "candle": "None",
       "spread_22_55": 10.41,
-      "spread_150_200": 28.84
+      "spread_150_200": 28.85
     },
     {
       "stock": "SIEMENS",
@@ -62,7 +62,7 @@
       "ema22": 3680.47,
       "ema55": 3663.42,
       "ema150": 3640.23,
-      "ema200": 3606.09,
+      "ema200": 3606.02,
       "macd": 41.23,
       "macd_signal": 32.63,
       "macd_histogram": 8.6,
@@ -70,7 +70,7 @@
       "rvol": 1.11,
       "candle": "None",
       "spread_22_55": 17.04,
-      "spread_150_200": 34.15
+      "spread_150_200": 34.2
     }
   ]
 }
