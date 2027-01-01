@@ -1,21 +1,40 @@
 {
   "scanner_name": "Aurora Nifty 200 — Daily 22/55 Trend Reversal",
-  "generated_at": "2027-01-01T00:26:21.794459+05:30",
+  "generated_at": "2027-01-02T00:28:12.684490+05:30",
   "market_status": "CLOSED — LAST TRADING DATA",
-  "market_data_date": "2026-12-30",
-  "market_data_session_display": "30-Dec-2026 03:30 PM IST",
-  "data_fetched_at": "2027-01-01T00:26:14.334000+05:30",
-  "data_fetched_display": "01-Jan-2027 12:26 AM IST",
-  "page_refreshed_at": "2027-01-01T00:26:21.794459+05:30",
-  "page_refreshed_display": "01-Jan-2027 12:26 AM IST",
+  "market_data_date": "2026-12-31",
+  "market_data_session_display": "31-Dec-2026 03:30 PM IST",
+  "data_fetched_at": "2027-01-02T00:28:05.263026+05:30",
+  "data_fetched_display": "02-Jan-2027 12:28 AM IST",
+  "page_refreshed_at": "2027-01-02T00:28:12.684490+05:30",
+  "page_refreshed_display": "02-Jan-2027 12:28 AM IST",
   "universe": "Nifty 200",
   "timeframe": "Daily",
-  "candidate_count": 0,
+  "candidate_count": 1,
   "mandatory_rules": [
     "22 EMA crossed above 55 EMA within 1–3 completed sessions.",
     "Current price above 22, 55, 150 and 200 EMA.",
     "150 EMA above 200 EMA."
   ],
   "secondary_note": "MACD, RVOL and reversal candles are displayed as secondary information only and do not filter candidates.",
-  "candidates": []
+  "candidates": [
+    {
+      "stock": "TATACAP",
+      "cross_date": "30-Dec-2026",
+      "sessions_since_cross": 1,
+      "cmp": 343.85,
+      "ema22": 339.9,
+      "ema55": 339.56,
+      "ema150": 339.99,
+      "ema200": 339.39,
+      "macd": 0.53,
+      "macd_signal": 0.05,
+      "macd_histogram": 0.48,
+      "macd_status": "Bullish Cross — 2 sessions ago",
+      "rvol": 0.41,
+      "candle": "Bullish Engulfing",
+      "spread_22_55": 0.34,
+      "spread_150_200": 0.6
+    }
+  ]
 }
